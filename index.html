@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رحلة التربية المقارنة</title>
+<meta name="claude:search" content="صفحة مذاكرة تفاعلية بالعربية لمقرر التربية المقارنة. محطات قصيرة على طريق ثلجي، كل شاشة فيها فكرة واحدة مرسومة ككروت أو خط زمني أو مقارنة، مع وضع إخفاء الشرح وأسئلة اختيار من متعدد تغطي كل محطة واختبار تفاصيل بالكروت ومراجعة وتايمر بومودورو على الجنب. Arabic visual study guide, flashcards and quiz for a comparative education course.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="snow" aria-hidden="true"></div>
+
+<aside id="pomo" aria-label="تايمر بومودورو">
+  <div class="globe" role="timer"><i id="psnow"></i><b id="ptime">٢٥:٠٠</b></div>
+  <strong id="pmode">تركيز</strong>
+  <div class="pdots" id="pdots" aria-hidden="true"></div>
+  <button id="pgo" class="main">ابدئي</button>
+  <button id="plen" title="غيري مدة التركيز">٢٥ د</button>
+  <button id="pskip">تخطي</button>
+</aside>
+<p id="toast" role="status"></p>
+
+<main id="home">
+  <header>
+    <svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3341"/><stop offset="1" stop-color="#3f8a97"/></linearGradient>
+        <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9e2e8"/></linearGradient>
+        <g id="pine"><path d="M0-120 30-66H14L42-26H20L54 18H-54L-20-26H-42L-14-66H-30Z" fill="#0f4a50"/><path d="M0-120 30-66H14L42-26H20L54 18H0Z" fill="#0a3a41"/><path d="M0-120 17-90Q0-78-17-90ZM-42-26-28-46Q0-30 28-46L42-26Q0-10-42-26Z" fill="#f4fbfc"/><path d="M-7 18H7V34H-7Z" fill="#5b2a2a"/></g>
+      </defs>
+      <path fill="url(#sky)" d="M0 0H1200V520H0Z"/>
+      <circle cx="330" cy="120" r="44" fill="#f4fbfc"/>
+      <path d="M0 330Q160 200 330 290T660 250T960 270T1200 220V520H0Z" fill="#6fb0ba"/>
+      <path d="M0 390Q220 290 470 360T900 330T1200 350V520H0Z" fill="#a8d2d9"/>
+      <use href="#pine" x="90" y="390"/><use href="#pine" x="170" y="404" transform="translate(51 121) scale(.7)"/>
+      <use href="#pine" x="1100" y="376"/><use href="#pine" x="1010" y="390" transform="translate(253 97) scale(.75)"/>
+      <use href="#pine" x="360" y="400"/><use href="#pine" x="700" y="385"/><use href="#pine" x="870" y="378"/><path d="M0 440Q300 370 620 420T1200 400V520H0Z" fill="url(#hill)"/>
+      <g transform="translate(440 330)">
+        <path d="M0 30H120V108H0Z" fill="#d1304b"/><path d="M120 30H170V108H120Z" fill="#a01f38"/>
+        <path d="M-14 36 60-26 134 36Z" fill="#b3263f"/><path d="M-20 38 60-32 112-32 188 38 134 38 60-20-14 44Z" fill="#fff"/>
+        <path d="M46 60H74V108H46Z" fill="#fff"/><path d="M12 54H34V78H12ZM86 54H108V78H86Z" fill="#ffe9a8" stroke="#fff" stroke-width="4"/>
+        <path d="M130-40H148V-6L130-20Z" fill="#7c1a2c"/><path d="M126-46H152V-38H126Z" fill="#fff"/>
+      </g>
+    </svg>
+    <div class="hi">
+      <h1>التربية المقارنة</h1>
+      <p>المقرر كله في محطات قصيرة. شاشة واحدة، فكرة واحدة.</p>
+      <div class="acts"><button id="go" class="main">ابدئي</button><button id="rev">أسئلة مراجعة</button></div>
+      <div class="prog"><i id="bar"></i></div><p id="count" class="small"></p>
+    </div>
+  </header>
+  <div id="trail"></div>
+</main>
+
+<main id="lesson" hidden>
+  <nav>
+    <button id="back">الخريطة</button>
+    <strong id="lname"></strong>
+    <button id="hide" aria-pressed="false">اخفي الشرح</button>
+  </nav>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <section id="stage" aria-live="polite"></section>
+  <footer><button id="prev">السابق</button><span id="pos"></span><button id="next" class="main">التالي</button></footer>
+</main>
+
+<script src="js/data-1.js"></script>
+<script src="js/data-2.js"></script>
+<script src="js/data-3.js"></script>
+<script src="js/script.js"></script>
+<script src="js/timer.js"></script>
+</body>
+</html>
